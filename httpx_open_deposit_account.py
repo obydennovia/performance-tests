@@ -31,7 +31,7 @@ print()
 
 # Тело запроса для открытия депозита на ранее созданного пользователя по userId пользователя
 open_deposite_account_payload = {
-  "userId": f"{create_user_response_data['user']['id']}"
+    "userId": f"{create_user_response_data['user']['id']}"
 }
 
 # Отправка запроса на открытие депозита на ранее созданного пользователя и получение ответа
