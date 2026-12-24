@@ -36,9 +36,9 @@ import httpx
 # with httpx.Client(
 #     base_url="https://jsonplaceholder.typicode.com",
 #     headers={"Authorization": "Bearer my_secret_token"},
-# ) as client:
-#     response1 = client.get("/todos/1")
-#     response2 = client.get("/todos/2")
+# ) as clients:
+#     response1 = clients.get("/todos/1")
+#     response2 = clients.get("/todos/2")
 # print(response1.json())
 # print(response1.request.headers)
 # print(response2.json())
